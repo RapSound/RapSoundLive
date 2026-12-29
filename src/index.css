@@ -1,0 +1,21 @@
+@import "@fontsource/anton/latin-400.css";
+@import "@fontsource/bebas-neue/latin-400.css";
+@import "@fontsource/barlow-condensed/latin-400.css";
+@import "@fontsource/barlow-condensed/latin-600.css";
+@import "@fontsource/barlow-condensed/latin-700.css";
+@import "tailwindcss";
+
+html, body, #root { margin: 0; overscroll-behavior: none; background: #09090b; }
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-tap-highlight-color: transparent; }
+
+.ui-btn { touch-action: manipulation; transition: background-color .1s, transform .08s; cursor: pointer; }
+.ui-btn:active:not(:disabled) { transform: scale(.95); }
+@media (hover: hover) { .ui-btn:hover:not(:disabled) { filter: brightness(1.25); } }
+.ui-input { min-height: 2.25rem; border-radius: .5rem; border: 1px solid rgb(255 255 255 / .1); background: #09090b; padding: .25rem .5rem; color: #f4f4f5; font-size: .8125rem; outline: none; }
+.ui-input:focus { border-color: #38bdf8; }
+input[type="range"] { accent-color: #38bdf8; height: 2rem; }
+.ui-pop { animation: pop .12s ease-out; }
+@keyframes pop { from { opacity: 0; scale: .97; } }
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.canvas-bg { background-color: #111114; background-image: radial-gradient(#ffffff12 1px, transparent 1px); background-size: 20px 20px; }
